@@ -3,6 +3,7 @@ import "./globals.css"
 import { WebVitals } from "@icco/react-common/WebVitals"
 import type { Metadata, Viewport } from "next"
 import { Bricolage_Grotesque } from "next/font/google"
+import { connection } from "next/server"
 import type { ReactNode } from "react"
 
 import { site } from "@/lib/site"
@@ -33,7 +34,12 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: "#e9e6f2" }
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default async function RootLayout({
+  children,
+}: {
+  children: ReactNode
+}) {
+  await connection()
   return (
     <html lang="en" className={display.variable}>
       <body className="flex min-h-dvh flex-col overflow-hidden bg-(--wall) font-sans text-(--ink-day) antialiased">
