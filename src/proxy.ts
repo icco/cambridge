@@ -36,9 +36,7 @@ export const config = {
     {
       source:
         "/((?!_next/static/|_next/image$|_next/image/|icon\\.svg$|healthz$).*)",
-      missing: [
-        { type: "header", key: "next-router-prefetch" },
-      ],
+      missing: [{ type: "header", key: "next-router-prefetch" }],
     },
   ],
 }
