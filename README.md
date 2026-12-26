@@ -6,7 +6,7 @@ An analog world clock art piece for a 27" portrait screen in London. It shows Lo
 
 ```sh
 nvm use
-npm install --global pnpm@11.2.2
+npm install --global pnpm@12.31.0
 export NODE_AUTH_TOKEN="$(gh auth token)"
 printf '%s\n' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' >> ~/.npmrc
 pnpm install --frozen-lockfile
