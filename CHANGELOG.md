@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/icco/cambridge/compare/v1.0.0...v1.0.1) (2027-01-02)
+
+### Miscellaneous Chores
+
+* **deps:** bump minimatch from 11.0.23 to 11.0.31 ([#55](https://github.com/icco/cambridge/issues/55)) ([d421d98](https://github.com/icco/cambridge/commit/d421d987f95819293c323f37305e7d07c1b4b701))
+
 ## 1.0.0 (2026-12-28)
 
 ### Features
